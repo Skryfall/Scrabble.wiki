@@ -1,1 +1,1 @@
-Dia
+![](https://github.com/Skryfall/Scrabble/blob/master/images/diagrama-de-arquitectura.jpeg)
