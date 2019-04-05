@@ -5,3 +5,7 @@ Al principo se usa la biblioteca de "rapidjson" pero al momento de implementarla
 La solución que se le encontró a este problema fue usar el serializador y deserializador de la biblioteca "Qt", la cual maneja la interfaz, ya que posee diversas funciones.
 
 SMS:
+
+Servidor:
+
+Cuando se empezó a montar el servidor se obtuvieron problemas, ya que la mayoría de ejemplos estaban implementados para ser utilizados por librerías que solamente están en Windows, y nosotros al usar Linux no podíamos usarlos, por lo que la búsqueda fue un poco complicada, pero cuando se encontró el ejemplo adecuado, funcionó sin problemas.
